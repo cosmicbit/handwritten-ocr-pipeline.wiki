@@ -2,14 +2,14 @@
 
 <div align="center">
 
-### Backend Wiki
-Reliable local setup for Django, PostgreSQL, Redis, and WebSockets.
+### Handwritten OCR Pipeline Wiki
+Backend, models, and deployment docs in one place.
 
-**Quick Links**  
-[Home](Home) · [Backend Setup](Backend-Setup) · [Troubleshooting](Troubleshooting)
+**Navigate**  
+[Backend Setup](Backend-Setup) · [Model Setup](Model-Setup) · [Troubleshooting](Troubleshooting)
 
-**Maintainers**  
-Backend Team
+**Status**  
+Maintained by project contributors
 
 **Last Updated**  
 February 25, 2026
