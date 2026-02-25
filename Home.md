@@ -1,3 +1,3 @@
-Welcome to the handwritten-ocr-pipeline wiki!
+## Welcome to Handwritten OCR Pipeline
 
-For setting up backend refer
+- [Backend Setup](Backend-Setup)
