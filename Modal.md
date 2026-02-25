@@ -1,1 +1,1 @@
-###Installation process of modal
+# Installation process of modal
