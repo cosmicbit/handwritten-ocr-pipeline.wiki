@@ -64,6 +64,7 @@ venv\Scripts\activate.bat
 Install dependencies:
 
 ```powershell
+pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu124
 pip install -r requirements_backend.txt
 ```
 
